@@ -1,3 +1,9 @@
+<!--
+  BRAND PALETTE (Digital Infusive)
+  Primary Orange F7941D | Secondary Black 080808 | Dark Navy 1F2930
+  LOGO: upload assets/logo.svg into this repo (same folder structure as this file)
+-->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7941D,100:FFD9A0&height=90&section=header&text=&fontSize=0" width="100%" alt="" />
@@ -6,24 +12,17 @@
 
 <img src="https://digitalinfusive.com/wp-content/uploads/2026/11/Logo.svg" height="110" alt="Digital Infusive logo" />
 
-<a href="https://digitalinfusive.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F7941D&center=true&vCenter=true&width=760&height=50&lines=Strategy.+Creativity.+Real+Growth.;Digital+Marketing+%26+AI+Growth+Agency;SEO+%C2%B7+AEO+%C2%B7+GEO+%C2%B7+AI+Search+Optimization;Performance+Marketing+%26+Lead+Generation;Websites%2C+Apps+%26+E-commerce+That+Convert" alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F7941D&center=true&vCenter=true&width=760&height=50&lines=Strategy.+Creativity.+Real+Growth.;Digital+Marketing+%26+AI+Growth+Agency;SEO+%C2%B7+AEO+%C2%B7+GEO+%C2%B7+AI+Search+Optimization;Performance+Marketing+%26+Lead+Generation;Websites%2C+Apps+%26+E-commerce+That+Convert" alt="Typing animation" />
 
 <br/>
 
-<a href="https://digitalinfusive.com/"><img src="https://img.shields.io/badge/Website-digitalinfusive.com-F7941D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://digitalinfusive.com/contact-us/"><img src="https://img.shields.io/badge/Free-Growth%20Audit-080808?style=for-the-badge&logo=rocket&logoColor=F7941D" alt="Free Growth Audit" /></a>
-<a href="mailto:Info@digitalinfusive.com"><img src="https://img.shields.io/badge/Email-Info@digitalinfusive.com-F7941D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+🌐 [digitalinfusive.com](https://digitalinfusive.com/) &nbsp;·&nbsp; ✉️ [Info@digitalinfusive.com](mailto:Info@digitalinfusive.com) &nbsp;·&nbsp; 🚀 [Free Growth Audit](https://digitalinfusive.com/contact-us/)
 
 <br/>
 
-<img src="https://img.shields.io/badge/250%2B-Brands%20Served-080808?style=flat-square&labelColor=F7941D" alt="250+ brands" />
-<img src="https://img.shields.io/badge/97-Google%20Reviews-080808?style=flat-square&labelColor=F7941D" alt="97 Google reviews" />
-<img src="https://img.shields.io/badge/Since-2021-080808?style=flat-square&labelColor=F7941D" alt="Founded 2021" />
-<img src="https://img.shields.io/badge/4-Offices-080808?style=flat-square&labelColor=F7941D" alt="4 offices" />
-<img src="https://img.shields.io/badge/Google-Partner-080808?style=flat-square&labelColor=F7941D" alt="Google Partner" />
-<img src="https://img.shields.io/badge/Meta-Business%20Partner-080808?style=flat-square&labelColor=F7941D" alt="Meta Business Partner" />
+| **250+** | **97** | **2021** | **4** |
+| :---: | :---: | :---: | :---: |
+| Brands Served | Google Reviews | Founded | Offices |
 
 </div>
 
@@ -116,30 +115,15 @@ SEO, PPC, social media, persuasive content, high-converting websites, e-commerce
   </tr>
 </table>
 
-<div align="center">
-
-[![Explore All Services](https://img.shields.io/badge/Explore%20All%20Services%20%E2%86%92-F7941D?style=for-the-badge)](https://digitalinfusive.com/services/)
-
-</div>
-
 ---
 
 ## 🏭 Industries We Grow
 
 <div align="center">
 
-[![Real Estate](https://img.shields.io/badge/Real%20Estate-080808?style=for-the-badge)](https://digitalinfusive.com/real-estate-seo/)
-[![Healthcare](https://img.shields.io/badge/Healthcare-080808?style=for-the-badge)](https://digitalinfusive.com/healthcare-seo/)
-[![Pharmacy](https://img.shields.io/badge/Pharmacy-080808?style=for-the-badge)](https://digitalinfusive.com/pharmacy-seo/)
-[![Restaurant](https://img.shields.io/badge/Food%20%26%20Restaurant-080808?style=for-the-badge)](https://digitalinfusive.com/restaurant-seo/)
-[![Travel & Tourism](https://img.shields.io/badge/Travel%20%26%20Tourism-080808?style=for-the-badge)](https://digitalinfusive.com/travel-tourism-seo/)
-[![Home Remodeling](https://img.shields.io/badge/Home%20Remodeling-080808?style=for-the-badge)](https://digitalinfusive.com/home-remodeling/)
-[![Education](https://img.shields.io/badge/Education%20%26%20EdTech-080808?style=for-the-badge)](https://digitalinfusive.com/education-seo/)
-[![Fitness](https://img.shields.io/badge/Fitness%20%26%20Wellness-080808?style=for-the-badge)](https://digitalinfusive.com/fitness-seo/)
-[![Agriculture](https://img.shields.io/badge/Agriculture%20%26%20AgriTech-080808?style=for-the-badge)](https://digitalinfusive.com/agriculture-seo/)
-[![Hospitality](https://img.shields.io/badge/Hotels%20%26%20Hospitality-080808?style=for-the-badge)](https://digitalinfusive.com/hospitality-seo/)
-[![Law Firm](https://img.shields.io/badge/Law%20Firm-080808?style=for-the-badge)](https://digitalinfusive.com/law-firm-seo/)
-[![Insurance](https://img.shields.io/badge/Insurance-080808?style=for-the-badge)](https://digitalinfusive.com/insurance-seo/)
+Real Estate &nbsp;·&nbsp; Healthcare &nbsp;·&nbsp; Pharmacy &nbsp;·&nbsp; Food & Restaurant &nbsp;·&nbsp; Travel & Tourism &nbsp;·&nbsp; Home Remodeling
+
+Education & EdTech &nbsp;·&nbsp; Fitness & Wellness &nbsp;·&nbsp; Agriculture & AgriTech &nbsp;·&nbsp; Hotels & Hospitality &nbsp;·&nbsp; Law Firm &nbsp;·&nbsp; Insurance
 
 </div>
 
@@ -149,16 +133,9 @@ SEO, PPC, social media, persuasive content, high-converting websites, e-commerce
 
 <div align="center">
 
-![SEMrush](https://img.shields.io/badge/SEMrush%20Certified-FF642D?style=for-the-badge&logo=semrush&logoColor=white)
-![Google Partner](https://img.shields.io/badge/Google%20Partner-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
-![Meta](https://img.shields.io/badge/Meta%20Business%20Partner-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+SEMrush Certified &nbsp;·&nbsp; Google Partner &nbsp;·&nbsp; Google Ads &nbsp;·&nbsp; Meta Business Partner &nbsp;·&nbsp; HubSpot
+
+WordPress &nbsp;·&nbsp; Elementor &nbsp;·&nbsp; Shopify &nbsp;·&nbsp; WooCommerce &nbsp;·&nbsp; Figma
 
 </div>
 
@@ -197,7 +174,7 @@ SEO, PPC, social media, persuasive content, high-converting websites, e-commerce
 | 24718 Tribe Square, Suite 306 | D-247, D Block, Sector 63 | Padam High Street, Fatehabad Rd | Shalimar Titanium, Gomti Nagar |
 | +1 (571) 463-1398 | +91 99976 60444 | +91 93688 85811 | +91 93688 85811 |
 
-<sub>Serving brands across 🇮🇳 India · 🇺🇸 United States · 🇨🇦 Canada · 🇬🇧 United Kingdom · 🇩🇪 Germany and beyond</sub>
+<sub>Serving brands across India · United States · Canada · United Kingdom · Germany and beyond</sub>
 
 </div>
 
@@ -208,13 +185,6 @@ SEO, PPC, social media, persuasive content, high-converting websites, e-commerce
 > *"Reliable and professional agency. Delivered work on time and exceeded expectations."* — Google Review
 
 > *"Great experience with Digital Infusive. Professional team, quality service, and excellent support."* — Google Review
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/250%2B-Brands%20Trust%20Us-F7941D?style=for-the-badge&labelColor=080808" alt="250+ brands" />
-<img src="https://img.shields.io/badge/97-Google%20Reviews-F7941D?style=for-the-badge&labelColor=080808" alt="97 Google reviews" />
-
-</div>
 
 ---
 
@@ -227,24 +197,14 @@ Let's connect your brand with the right audience through smarter, intent-driven 
 
 <br/>
 
-<a href="https://digitalinfusive.com/contact-us/"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Get%20a%20Free%20Growth%20Audit-F7941D?style=for-the-badge" alt="Get a free growth audit" /></a>
-<a href="https://digitalinfusive.com/case-study/"><img src="https://img.shields.io/badge/%F0%9F%93%82%20View%20Case%20Studies-080808?style=for-the-badge" alt="Case studies" /></a>
-<a href="https://digitalinfusive.com/blog/"><img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F%20Read%20Our%20Blog-080808?style=for-the-badge" alt="Blog" /></a>
+🚀 **[Get a Free Growth Audit](https://digitalinfusive.com/contact-us/)**
 
-<br/><br/>
+<br/>
 
-<a href="https://www.linkedin.com/company/digital-infusive/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/digitalinfusive/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.facebook.com/digitalinfusive/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://x.com/DigitalInfusive"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://in.pinterest.com/digitalinfusive/"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" /></a>
-
-</div>
-
-<div align="center">
+[LinkedIn](https://www.linkedin.com/company/digital-infusive/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/digitalinfusive/) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/digitalinfusive/) &nbsp;·&nbsp; [X](https://x.com/DigitalInfusive) &nbsp;·&nbsp; [Pinterest](https://in.pinterest.com/digitalinfusive/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD9A0,100:F7941D&height=90&section=footer" width="100%" alt="" />
 
-<sub>© 2026 Digital Infusive · <a href="https://digitalinfusive.com/">digitalinfusive.com</a></sub>
+<sub>© 2026 Digital Infusive · digitalinfusive.com</sub>
 
 </div>
